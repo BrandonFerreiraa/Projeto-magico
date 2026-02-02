@@ -9,7 +9,7 @@ Aplicação web que utiliza IA para gerar backgrounds personalizados a partir de
 - Integração com IA via webhook (n8n)
 
 ## 📸 Preview
-assets/preview.png
+![Preview do Fundo Mágico](assets/preview.png)
 
 ## ⚙️ Como usar
 1. Clone o repositório
